@@ -5,23 +5,23 @@
 class Dot < Formula
   desc "Type-safe symbolic link manager for dotfiles"
   homepage "https://github.com/yaklabco/dot"
-  version "0.7.0"
+  version "0.8.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/yaklabco/dot/releases/download/v0.7.0/dot_0.7.0_Darwin_x86_64.tar.gz"
-      sha256 "cdd6f5d2ed3d6190ee50abcbf8f45a9e54ee7ac2285df78dc0629e02c8e9f688"
+      url "https://github.com/yaklabco/dot/releases/download/v0.8.0/dot_0.8.0_Darwin_x86_64.tar.gz"
+      sha256 "63a4bb7d9dc5ffa4ca1a5f1e75aa63ce013bd99410e2ae38834f9cf158892874"
 
-      def install
+      define_method(:install) do
         bin.install "dot"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/yaklabco/dot/releases/download/v0.7.0/dot_0.7.0_Darwin_arm64.tar.gz"
-      sha256 "3618c0f65bb3bc54dc78cce0d2dcb056054dc9df1afe36f686b8179fd989e025"
+      url "https://github.com/yaklabco/dot/releases/download/v0.8.0/dot_0.8.0_Darwin_arm64.tar.gz"
+      sha256 "b9ee6816986424a621c0456c9a9b4fed057658738ea8b3594e779ebf846927e4"
 
-      def install
+      define_method(:install) do
         bin.install "dot"
       end
     end
@@ -29,16 +29,16 @@ class Dot < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/yaklabco/dot/releases/download/v0.7.0/dot_0.7.0_Linux_x86_64.tar.gz"
-      sha256 "b0155f73735082d8b9c888e7650d46d406d645da96118b4a9085bf185f377672"
-      def install
+      url "https://github.com/yaklabco/dot/releases/download/v0.8.0/dot_0.8.0_Linux_x86_64.tar.gz"
+      sha256 "65f4a37e9203fd54b1b95831ad362a08898c125a2d0c65dd4aa6eba961b9fd79"
+      define_method(:install) do
         bin.install "dot"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/yaklabco/dot/releases/download/v0.7.0/dot_0.7.0_Linux_arm64.tar.gz"
-      sha256 "4cbadb0a8250f7192a35f0e5d9f7fb573f06039b87db6a95d5673999691b9a70"
-      def install
+      url "https://github.com/yaklabco/dot/releases/download/v0.8.0/dot_0.8.0_Linux_arm64.tar.gz"
+      sha256 "b1b7de2d10ad1a35e26d4794d3a88bb40a060b657fda48280b166d76fa683ce9"
+      define_method(:install) do
         bin.install "dot"
       end
     end
